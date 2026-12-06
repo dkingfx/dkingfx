@@ -17,6 +17,19 @@
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 
+## 🧰 What I've built with
+
+| | |
+|---|---|
+| **AI models & APIs** | Claude (Anthropic API) · OpenAI · [OpenRouter](https://openrouter.ai) · [fal.ai](https://fal.ai) · [Hugging Face](https://huggingface.co) (Hub, Diffusers) · FLUX.1 run locally on Apple Silicon |
+| **Agents** | Claude Code · multi-model agent pipelines with human review · OpenClaw · Hermes Agent (in progress) |
+| **Web & backend** | TypeScript · Next.js · React · tRPC · Prisma · PostgreSQL · Convex · Temporal.io · Go · Python |
+| **Auth & payments** | Clerk · Stripe |
+| **Cloud & infra** | Vercel · Cloudflare R2 · AWS · Docker · Vercel Blob |
+| **Integrations** | Microsoft Graph · Telegram Bot API |
+| **Documents & media** | pdf-lib · PDF.js · headless Chromium · Gradio |
+| **Audio** | C++ · JUCE · MIDI (VST3 / AU) |
+
 ---
 
 ## 🏈 ProxyDFS &nbsp;·&nbsp; [proxydfs.vercel.app](https://proxydfs.vercel.app)
@@ -35,7 +48,7 @@ Uses Monte Carlo simulation and ILP against DraftKings salary constraints. The f
 
 AI-agent publishing pipeline for a Wired/Engadget-style tech site.
 
-Inbound via Telegram Bot API. A multi-model agent stack handles research, drafting, and editing with different models tuned for each stage. Images come from my own Flux Generator (below), running FLUX.1-schnell locally on Apple Silicon, alongside paid hosted models on [fal.ai](https://fal.ai) and [Hugging Face](https://huggingface.co), with [OpenRouter](https://openrouter.ai) coming soon. Finished images are streamed to Cloudflare R2. Nothing auto-publishes. Every article goes through a human review queue.
+Inbound via Telegram Bot API. A multi-model agent stack handles research, drafting, and editing with different models tuned for each stage. Images come from my own Flux Generator (below), running FLUX.1-schnell locally on Apple Silicon, alongside paid hosted models on [fal.ai](https://fal.ai) and [Hugging Face](https://huggingface.co). Finished images are streamed to Cloudflare R2. Nothing auto-publishes. Every article goes through a human review queue.
 
 **Stack:** Next.js · TypeScript · PostgreSQL · Cloudflare R2 · Telegram Bot API · FLUX.1 (MPS) · fal.ai · Hugging Face · Vercel
 
