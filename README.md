@@ -35,9 +35,9 @@ Uses Monte Carlo simulation and ILP against DraftKings salary constraints. The f
 
 AI-agent publishing pipeline for a Wired/Engadget-style tech site.
 
-Inbound via Telegram Bot API. A multi-model agent stack handles research, drafting, and editing with different models tuned for each stage. Images come from my own Flux Generator (below), running FLUX.1 locally on Apple Silicon, and are streamed to Cloudflare R2. Nothing auto-publishes. Every article goes through a human review queue.
+Inbound via Telegram Bot API. A multi-model agent stack handles research, drafting, and editing with different models tuned for each stage. Images come from my own Flux Generator (below), running FLUX.1-schnell locally on Apple Silicon, alongside paid hosted models on [fal.ai](https://fal.ai) and [Hugging Face](https://huggingface.co), with [OpenRouter](https://openrouter.ai) coming soon. Finished images are streamed to Cloudflare R2. Nothing auto-publishes. Every article goes through a human review queue.
 
-**Stack:** Next.js · TypeScript · PostgreSQL · Cloudflare R2 · Telegram Bot API · FLUX.1 (MPS) · Vercel
+**Stack:** Next.js · TypeScript · PostgreSQL · Cloudflare R2 · Telegram Bot API · FLUX.1 (MPS) · fal.ai · Hugging Face · Vercel
 
 → [artificialdispatch-overview](https://github.com/dkingfx/artificialdispatch-overview) — architecture + Mermaid diagram
 
@@ -89,7 +89,7 @@ MIDI drum humanizer VST/AU plugin built with zero prior C++ or audio DSP knowled
 
 ## ⚡ Flux Generator
 
-Local FLUX.1-schnell and FLUX.1-dev image generation pipeline on Apple Silicon. Runs fully offline via MPS acceleration with no API keys needed. Powers the image pipeline in Artificial Dispatch and, most recently, the scene art for my YouTube content factory, a set of faceless sleep and ambience channels.
+Local [FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) image generation pipeline on Apple Silicon (FLUX.1-dev supported for personal use). Runs fully offline via MPS acceleration with no API keys needed. Powers the image pipeline in Artificial Dispatch and, most recently, the scene art for my YouTube content factory, a set of faceless sleep and ambience channels.
 
 **Stack:** Python · Hugging Face Diffusers · MPS (Apple Silicon) · Gradio
 
