@@ -53,6 +53,14 @@ Owners get a console with team invites, report statuses, review requests and act
 
 ---
 
+## 🌅 Afterglow Infinite &nbsp;·&nbsp; [afterglow-experience.vercel.app](https://afterglow-experience.vercel.app)
+
+Immersive web companion for an EDM album. A chapter-based journey from neon ignition through the full album arc to the afterglow. Built as a visual and interactive counterpart to the music, not a static promo page.
+
+**Stack:** Next.js · TypeScript · Tailwind · Framer Motion · Vercel
+
+---
+
 ## 🏢 EntraHub
 
 Enterprise Microsoft 365 lifecycle SaaS for provisioning, deprovisioning, and license management via Microsoft Graph.
@@ -68,14 +76,6 @@ Uses Temporal.io for durable execution so onboarding and offboarding workflows s
 Control plane for the agentic editorial team behind Artificial Dispatch. Manages agents in an org-chart hierarchy with departments, reporting lines, and an auto-discovery setup wizard. Primary runtime is OpenClaw. Working on compatibility with Hermes Agent and other harnesses.
 
 **Stack:** Next.js · TypeScript · Convex · Clerk · OpenClaw
-
----
-
-## 🌅 Afterglow Infinite &nbsp;·&nbsp; [afterglow-experience.vercel.app](https://afterglow-experience.vercel.app)
-
-Immersive web companion for an EDM album. A chapter-based journey from neon ignition through the full album arc to the afterglow. Built as a visual and interactive counterpart to the music, not a static promo page.
-
-**Stack:** Next.js · TypeScript · Tailwind · Framer Motion · Vercel
 
 ---
 
