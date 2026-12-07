@@ -15,20 +15,32 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 
 ## 🧰 What I've built with
 
 | | |
 |---|---|
+| **Apple platforms** | Swift · SwiftUI · SwiftData · watchOS · WidgetKit · Live Activities · App Intents · Speech · Core Location · EventKit · StoreKit · Vision |
 | **AI models & APIs** | Claude (Anthropic API) · OpenAI · [OpenRouter](https://openrouter.ai) · [fal.ai](https://fal.ai) · [Hugging Face](https://huggingface.co) (Hub, Diffusers) · FLUX.1 run locally on Apple Silicon |
 | **Agents** | Claude Code · multi-model agent pipelines with human review · OpenClaw · Hermes Agent (in progress) |
 | **Web & backend** | TypeScript · Next.js · React · tRPC · Prisma · PostgreSQL · Convex · Temporal.io · Go · Python |
-| **Auth & payments** | Clerk · Stripe |
+| **Auth & payments** | Clerk · Auth0 · Stripe · StoreKit |
 | **Cloud & infra** | Vercel · Cloudflare R2 · AWS · Docker · Vercel Blob |
 | **Integrations** | Microsoft Graph · Telegram Bot API |
 | **Documents & media** | pdf-lib · PDF.js · headless Chromium · Gradio |
 | **Audio** | C++ · JUCE · MIDI (VST3 / AU) |
+
+---
+
+## 🍎 Pombry &nbsp;·&nbsp; [App Store](https://apps.apple.com/us/app/pombry-to-do-list-reminders/id6799365266) &nbsp;·&nbsp; [pombry.app](https://www.pombry.app)
+
+To-do list, reminders and voice notes for iPhone and Apple Watch, built for brains that capture everything and organize nothing. Capture takes two taps, by voice or text, and things come back at the right time or when you arrive at the right place. Live on the App Store since September 2026 and my most active project, with a version for iPhone Duo in progress.
+
+Fully native: SwiftUI and SwiftData, location reminders on Core Location geofences, speech-to-text on the device, Apple Reminders and Calendar through EventKit, widgets, Live Activities, Siri and Shortcuts through App Intents, and a companion Apple Watch app. Published under SYSTEM 404 INC.
+
+**Stack:** Swift · SwiftUI · SwiftData · watchOS · WidgetKit · ActivityKit · App Intents · Speech · Core Location · EventKit · StoreKit · Convex
 
 ---
 
@@ -79,6 +91,14 @@ Immersive web companion for an EDM album. A chapter-based journey from neon igni
 MIDI drum humanizer VST/AU plugin built with zero prior C++ or audio DSP knowledge. A test to see how far AI-assisted development could reach outside a familiar stack. The live demo runs the same humanizer in the browser: hear a beat go from straight to played, or drop in your own drum MIDI and download the humanized version. Has genre presets and per-voice TIME/VEL/SWING/FEEL controls. Loads in Logic Pro, Ableton, and any DAW.
 
 **Stack:** C++ · JUCE · MIDI
+
+---
+
+## 🔧 Buzzmend &nbsp;·&nbsp; *in development*
+
+Gym equipment repair app. A member snaps a photo of a broken machine, and Apple Vision on the device identifies the equipment and reads any "out of order" sign to fill in the report. Reports land in a public feed where other members upvote them, and the gym assigns the repair and posts progress until it's fixed. The member iOS app and the Convex backend are being built now.
+
+**Stack:** Swift · SwiftUI · Vision · Convex · Auth0 · TypeScript
 
 ---
 
