@@ -80,6 +80,22 @@ Inbound via Telegram Bot API. A multi-model agent stack handles research, drafti
 
 ---
 
+## 🎬 MediaForge &nbsp;·&nbsp; *in development*
+
+My YouTube content factory: a local-first system that researches, produces and prepares long-form media for several channels. The first channels are hours-long sleep and relaxation videos, like rain and fireplace scenes. A headless worker on a Mac mini runs a durable job queue that generates scene art with my Flux Generator, builds soundscapes with ElevenLabs and Stable Audio via fal.ai, and assembles the final video with FFmpeg. Quality, licensing and a human approval step come before anything is published.
+
+**Stack:** Python · FFmpeg · SQLite · FLUX.1 (mflux) · ElevenLabs · Stable Audio · fal.ai
+
+---
+
+## ⚡ Flux Generator
+
+Local [FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) image generation pipeline on Apple Silicon (FLUX.1-dev supported for personal use). Runs fully offline via MPS acceleration with no API keys needed. Powers the image pipeline in Artificial Dispatch and, most recently, the scene art for my YouTube content factory, a set of faceless sleep and ambience channels.
+
+**Stack:** Python · Hugging Face Diffusers · MPS (Apple Silicon) · Gradio
+
+---
+
 ## 🌅 Afterglow Infinite &nbsp;·&nbsp; [afterglow-experience.vercel.app](https://afterglow-experience.vercel.app)
 
 Immersive web companion for an EDM album. A chapter-based journey from neon ignition through the full album arc to the afterglow. Built as a visual and interactive counterpart to the music, not a static promo page.
@@ -104,14 +120,6 @@ Gym equipment repair app. A member snaps a photo of a broken machine, and Apple 
 
 ---
 
-## 🎬 MediaForge &nbsp;·&nbsp; *in development*
-
-My YouTube content factory: a local-first system that researches, produces and prepares long-form media for several channels. The first channels are hours-long sleep and relaxation videos, like rain and fireplace scenes. A headless worker on a Mac mini runs a durable job queue that generates scene art with my Flux Generator, builds soundscapes with ElevenLabs and Stable Audio via fal.ai, and assembles the final video with FFmpeg. Quality, licensing and a human approval step come before anything is published.
-
-**Stack:** Python · FFmpeg · SQLite · FLUX.1 (mflux) · ElevenLabs · Stable Audio · fal.ai
-
----
-
 ## 🏢 EntraHub
 
 Enterprise Microsoft 365 lifecycle SaaS for provisioning, deprovisioning, and license management via Microsoft Graph.
@@ -127,14 +135,6 @@ Uses Temporal.io for durable execution so onboarding and offboarding workflows s
 Control plane for the agentic editorial team behind Artificial Dispatch. Manages agents in an org-chart hierarchy with departments, reporting lines, and an auto-discovery setup wizard. Primary runtime is OpenClaw. Working on compatibility with Hermes Agent and other harnesses.
 
 **Stack:** Next.js · TypeScript · Convex · Clerk · OpenClaw
-
----
-
-## ⚡ Flux Generator
-
-Local [FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) image generation pipeline on Apple Silicon (FLUX.1-dev supported for personal use). Runs fully offline via MPS acceleration with no API keys needed. Powers the image pipeline in Artificial Dispatch and, most recently, the scene art for my YouTube content factory, a set of faceless sleep and ambience channels.
-
-**Stack:** Python · Hugging Face Diffusers · MPS (Apple Silicon) · Gradio
 
 ---
 
