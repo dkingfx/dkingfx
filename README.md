@@ -104,6 +104,14 @@ Gym equipment repair app. A member snaps a photo of a broken machine, and Apple 
 
 ---
 
+## 🎬 MediaForge &nbsp;·&nbsp; *in development*
+
+My YouTube content factory: a local-first system that researches, produces and prepares long-form media for several channels. The first channels are hours-long sleep and relaxation videos, like rain and fireplace scenes. A headless worker on a Mac mini runs a durable job queue that generates scene art with my Flux Generator, builds soundscapes with ElevenLabs and Stable Audio via fal.ai, and assembles the final video with FFmpeg. Quality, licensing and a human approval step come before anything is published.
+
+**Stack:** Python · FFmpeg · SQLite · FLUX.1 (mflux) · ElevenLabs · Stable Audio · fal.ai
+
+---
+
 ## 🏢 EntraHub
 
 Enterprise Microsoft 365 lifecycle SaaS for provisioning, deprovisioning, and license management via Microsoft Graph.
