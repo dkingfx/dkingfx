@@ -24,7 +24,7 @@
 |---|---|
 | **Apple platforms** | Swift · SwiftUI · SwiftData · watchOS · WidgetKit · Live Activities · App Intents · Speech · Core Location · EventKit · StoreKit · Vision |
 | **AI models & APIs** | Claude (Anthropic API) · OpenAI · [OpenRouter](https://openrouter.ai) · [fal.ai](https://fal.ai) · [Hugging Face](https://huggingface.co) (Hub, Diffusers) · FLUX.1 run locally on Apple Silicon |
-| **Agents** | Claude Code · multi-model agent pipelines with human review · OpenClaw · Hermes Agent (in progress) |
+| **Agents** | Claude Code · multi-model agent pipelines with human review · OpenClaw · Hermes Agent (in development) |
 | **Web & backend** | TypeScript · Next.js · React · tRPC · Prisma · PostgreSQL · Convex · Temporal.io · Go · Python |
 | **Auth & payments** | Clerk · Auth0 · Stripe · StoreKit |
 | **Cloud & infra** | Vercel · Cloudflare R2 · AWS · Docker · Vercel Blob · Proxmox · Terraform · Ansible · Packer |
@@ -60,23 +60,23 @@ Owners get a console with team invites, report statuses, review requests and act
 
 DraftKings lineup optimizer where AI agents are first-class consumers alongside humans.
 
-Uses Monte Carlo simulation and ILP against DraftKings salary constraints. The full loop — pull slate, optimize, export CSV — is a REST API with Claude/GPT skill files. Agents can run the entire workflow with no human involved.
+Uses Monte Carlo simulation and ILP against DraftKings salary constraints. The full workflow, from pulling a slate to optimizing and exporting a CSV, is available through a REST API with Claude and GPT skill files. Agents can run the entire workflow with no human involved.
 
 **Stack:** Next.js 15 · TypeScript · Convex · Clerk · Stripe · Vercel &nbsp;·&nbsp; Free / Pro / Agent API tiers
 
-→ [proxydfs-agent-examples](https://github.com/dkingfx/proxydfs-agent-examples) — skill files + curl examples
+→ [proxydfs-agent-examples](https://github.com/dkingfx/proxydfs-agent-examples): skill files and curl examples
 
 ---
 
 ## 📰 Artificial Dispatch &nbsp;·&nbsp; [artificialdispatch.vercel.app](https://artificialdispatch.vercel.app)
 
-AI-agent publishing pipeline for a Wired/Engadget-style tech site.
+AI agent publishing pipeline for a Wired- and Engadget-style tech site.
 
-Inbound via Telegram Bot API. A multi-model agent stack handles research, drafting, and editing with different models tuned for each stage. Images come from my own Flux Generator (below), running FLUX.1-schnell locally on Apple Silicon, alongside paid hosted models on [fal.ai](https://fal.ai) and [Hugging Face](https://huggingface.co). Finished images are streamed to Cloudflare R2. Nothing auto-publishes. Every article goes through a human review queue.
+Inbound via Telegram Bot API. A multi-model agent stack handles research, drafting, and editing with different models tuned for each stage. Images come from my own Flux Generator (below), running FLUX.1-schnell locally on Apple Silicon, alongside paid hosted models on [fal.ai](https://fal.ai) and [Hugging Face](https://huggingface.co). Finished images are streamed to Cloudflare R2. Nothing is published automatically. Every article goes through a human review queue.
 
 **Stack:** Next.js · TypeScript · PostgreSQL · Cloudflare R2 · Telegram Bot API · FLUX.1 (MPS) · fal.ai · Hugging Face · Vercel
 
-→ [artificialdispatch-overview](https://github.com/dkingfx/artificialdispatch-overview) — architecture + Mermaid diagram
+→ [artificialdispatch-overview](https://github.com/dkingfx/artificialdispatch-overview): architecture and Mermaid diagram
 
 ---
 
@@ -90,7 +90,7 @@ My YouTube content factory: a local-first system that researches, produces and p
 
 ## ⚡ Flux Generator
 
-Local [FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) image generation pipeline on Apple Silicon (FLUX.1-dev supported for personal use). Runs fully offline via MPS acceleration with no API keys needed. Powers the image pipeline in Artificial Dispatch and, most recently, the scene art for my YouTube content factory, a set of faceless sleep and ambience channels.
+Local [FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) image generation pipeline on Apple Silicon (FLUX.1-dev supported for personal use). Runs fully offline via MPS acceleration with no API keys needed. Powers the image pipeline in Artificial Dispatch and the scene art for my YouTube content factory, a set of faceless sleep and ambience channels.
 
 **Stack:** Python · Hugging Face Diffusers · MPS (Apple Silicon) · Gradio
 
@@ -106,7 +106,7 @@ Immersive web companion for an EDM album. A chapter-based journey from neon igni
 
 ## 🥁 PEDRUM &nbsp;·&nbsp; [pedrum-demo.vercel.app](https://pedrum-demo.vercel.app)
 
-MIDI drum humanizer VST/AU plugin built with zero prior C++ or audio DSP knowledge. A test to see how far AI-assisted development could reach outside a familiar stack. The live demo runs the same humanizer in the browser: hear a beat go from straight to played, or drop in your own drum MIDI and download the humanized version. Has genre presets and per-voice TIME/VEL/SWING/FEEL controls. Loads in Logic Pro, Ableton, and any DAW.
+MIDI drum humanizer VST3/AU plugin. I built it without prior C++ or audio DSP experience to see how far AI-assisted development could take me beyond my usual stack. The live demo uses the same humanizer in the browser: hear a beat change from straight to played, or upload drum MIDI and download a humanized version. It includes genre presets and per-voice TIME, VEL, SWING, and FEEL controls. It loads in Logic Pro, Ableton, and other DAWs.
 
 **Stack:** C++ · JUCE · MIDI
 
@@ -165,8 +165,8 @@ Two recent examples: **NetBox**, the open-source network documentation and IP ma
 
 ## 🔨 Client Work
 
-- **[Louis V Handyman](https://www.louisvhandyman.com)** — business site for a local handyman service
-- **[Swim For It FTL](https://swimforitftl.com)** — site for a Fort Lauderdale swim school
+- **[Louis V Handyman](https://www.louisvhandyman.com)**: business site for a local handyman service
+- **[Swim For It FTL](https://swimforitftl.com)**: site for a Fort Lauderdale swim school
 
 **Stack:** Astro · Tailwind
 
