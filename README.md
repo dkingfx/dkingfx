@@ -148,7 +148,7 @@ A Pine Script strategy and chart indicator for the Opening Range Breakout setup.
 
 ## 🧪 Home lab
 
-Outside of work I run a home lab, because I like finding out how things work by running them myself. It's where I try open-source tools, rebuild production-style workflows and demos, and check whether something could save money or fit into a company before anyone has to pay for it.
+Outside of work I run a home lab, because I like finding out how things work by running them myself. Open-source software has a huge community behind it and is solid enough to run real workloads, the same way Linux runs so much of the business world. The lab is where I find out which tools hold up: what could replace a paid SaaS product, what would fit into an existing environment, and what's worth building on. I also use it to rebuild production-style workflows and demos.
 
 - **Virtualization & containers:** Proxmox for test environments and demos, plus about 50 Docker containers on a UGREEN NAS
 - **Self-hosted alternatives to paid services:** Nextcloud, Immich, Gitea, n8n, MinIO, Jellyfin
