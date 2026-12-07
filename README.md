@@ -152,7 +152,7 @@ Outside of work I run a home lab, because I like finding out how things work by 
 
 Two recent examples: **NetBox**, the open-source network documentation and IP management tool, which I use to document my own network with the free community edition; and **Proxmox**, which many organizations are now looking at as an alternative to VMware.
 
-The same tools made it into my day job. Working with Claude as my pair programmer, I built a provisioning pipeline where a site only needs a base Proxmox install and a single IP address: Packer builds Windows templates straight from the ISO (servers and Windows 11 IT jump boxes), and Terraform deploys the VMs, so the same setup rolls out across many sites.
+The same tools made it into my day job. Working with Claude as my pair programmer, I built a provisioning pipeline where a site only needs a base Proxmox install and a single IP address: Packer builds Windows templates straight from the ISO (servers and Windows 11 IT jump boxes), and Terraform deploys the VMs. It now covers 12 physical sites and two AWS regions.
 
 - **Virtualization & containers:** Proxmox for test environments and demos, plus about 50 Docker containers on a UGREEN NAS
 - **Self-hosted alternatives to paid services:** Nextcloud, Immich, Gitea, n8n, MinIO, Jellyfin
