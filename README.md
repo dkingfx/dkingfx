@@ -74,6 +74,14 @@ Immersive web companion for an EDM album. A chapter-based journey from neon igni
 
 ---
 
+## 🥁 PEDRUM &nbsp;·&nbsp; [pedrum-demo.vercel.app](https://pedrum-demo.vercel.app)
+
+MIDI drum humanizer VST/AU plugin built with zero prior C++ or audio DSP knowledge. A test to see how far AI-assisted development could reach outside a familiar stack. The live demo runs the same humanizer in the browser: hear a beat go from straight to played, or drop in your own drum MIDI and download the humanized version. Has genre presets and per-voice TIME/VEL/SWING/FEEL controls. Loads in Logic Pro, Ableton, and any DAW.
+
+**Stack:** C++ · JUCE · MIDI
+
+---
+
 ## 🏢 EntraHub
 
 Enterprise Microsoft 365 lifecycle SaaS for provisioning, deprovisioning, and license management via Microsoft Graph.
@@ -89,14 +97,6 @@ Uses Temporal.io for durable execution so onboarding and offboarding workflows s
 Control plane for the agentic editorial team behind Artificial Dispatch. Manages agents in an org-chart hierarchy with departments, reporting lines, and an auto-discovery setup wizard. Primary runtime is OpenClaw. Working on compatibility with Hermes Agent and other harnesses.
 
 **Stack:** Next.js · TypeScript · Convex · Clerk · OpenClaw
-
----
-
-## 🥁 PEDRUM
-
-MIDI drum humanizer VST/AU plugin built with zero prior C++ or audio DSP knowledge. A test to see how far AI-assisted development could reach outside a familiar stack. Has genre presets and per-voice TIME/VEL/SWING/FEEL controls. Loads in Logic Pro, Ableton, and any DAW.
-
-**Stack:** C++ · JUCE · MIDI
 
 ---
 
