@@ -130,6 +130,14 @@ Local [FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) 
 
 ---
 
+## 📈 Opening Range Breakout (ORB) for TradingView
+
+A Pine Script strategy and chart indicator for the Opening Range Breakout setup. It marks the high and low of the first 15 minutes after the market opens (9:30 to 9:45 by default) and trades the breakout from that range, with optional retest, volume and trend filters and trailing or fixed stops. Versioned through backtests, with a trade journal and notes comparing each version.
+
+**Stack:** Pine Script v5 · TradingView
+
+---
+
 ## 🔨 Client Work
 
 - **[Louis V Handyman](https://www.louisvhandyman.com)** — business site for a local handyman service
