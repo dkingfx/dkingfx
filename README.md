@@ -27,7 +27,7 @@
 | **Agents** | Claude Code · multi-model agent pipelines with human review · OpenClaw · Hermes Agent (in progress) |
 | **Web & backend** | TypeScript · Next.js · React · tRPC · Prisma · PostgreSQL · Convex · Temporal.io · Go · Python |
 | **Auth & payments** | Clerk · Auth0 · Stripe · StoreKit |
-| **Cloud & infra** | Vercel · Cloudflare R2 · AWS · Docker · Vercel Blob |
+| **Cloud & infra** | Vercel · Cloudflare R2 · AWS · Docker · Vercel Blob · Proxmox · Terraform · Ansible · Packer |
 | **Integrations** | Microsoft Graph · Telegram Bot API |
 | **Documents & media** | pdf-lib · PDF.js · headless Chromium · Gradio |
 | **Audio** | C++ · JUCE · MIDI (VST3 / AU) |
@@ -155,9 +155,9 @@ Outside of work I run a home lab, because I like finding out how things work by 
 - **Monitoring:** Grafana, Prometheus, Loki, InfluxDB, Vector, NetAlertX
 - **Identity & access:** Authentik single sign-on (OIDC), Nginx Proxy Manager, Cloudflare Tunnel
 - **Networking:** UniFi and Meraki with segmented VLANs, clustered Technitium DNS, documented in NetBox
-- **Automation:** Ansible, Home Assistant, Watchtower
+- **Infrastructure as code & automation:** Terraform (including Proxmox VMs), Ansible, Packer, Pulumi, cloud-init, plus Home Assistant and Watchtower
 
-**Stack:** Proxmox · Docker · Linux · PostgreSQL · Redis · Grafana · Prometheus · Authentik · UniFi · Meraki · Ansible
+**Stack:** Proxmox · Docker · Linux · Terraform · Ansible · Packer · PostgreSQL · Redis · Grafana · Prometheus · Authentik · UniFi · Meraki
 
 ---
 
