@@ -150,6 +150,8 @@ A Pine Script strategy and chart indicator for the Opening Range Breakout setup.
 
 Outside of work I run a home lab, because I like finding out how things work by running them myself. Open-source software has a huge community behind it and is solid enough to run real workloads, the same way Linux runs so much of the business world. The lab is where I find out which tools hold up: what could replace a paid SaaS product, what would fit into an existing environment, and what's worth building on. I also use it to rebuild production-style workflows and demos.
 
+Two recent examples: **NetBox**, the open-source network documentation and IP management tool, which I use to document my own network with the free community edition; and **Proxmox**, which many organizations are now looking at as an alternative to VMware.
+
 - **Virtualization & containers:** Proxmox for test environments and demos, plus about 50 Docker containers on a UGREEN NAS
 - **Self-hosted alternatives to paid services:** Nextcloud, Immich, Gitea, n8n, MinIO, Jellyfin
 - **Monitoring:** Grafana, Prometheus, Loki, InfluxDB, Vector, NetAlertX
