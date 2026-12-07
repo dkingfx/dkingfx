@@ -44,6 +44,18 @@ Fully native: SwiftUI and SwiftData, location reminders on Core Location geofenc
 
 ---
 
+## 🏠 Fusembly &nbsp;·&nbsp; [app.fusembly.com](https://app.fusembly.com)
+
+Report builder for home inspection companies. Inspectors bring the completed 4-Point or Wind Mitigation form and their field photos, and Fusembly assembles one finished, branded PDF report with photo sections, appendices and an optional cover page.
+
+In active use by a home inspection company, which worked with me to shape the app around how their inspectors actually work.
+
+Owners get a console with team invites, report statuses, review requests and activity. Reports are merged and rendered server-side with pdf-lib and headless Chromium.
+
+**Stack:** Next.js · TypeScript · Clerk · Vercel Blob · Cloudflare R2 · pdf-lib · PDF.js · Chromium · Vercel
+
+---
+
 ## 🏈 ProxyDFS &nbsp;·&nbsp; [proxydfs.vercel.app](https://proxydfs.vercel.app)
 
 DraftKings lineup optimizer where AI agents are first-class consumers alongside humans.
@@ -65,18 +77,6 @@ Inbound via Telegram Bot API. A multi-model agent stack handles research, drafti
 **Stack:** Next.js · TypeScript · PostgreSQL · Cloudflare R2 · Telegram Bot API · FLUX.1 (MPS) · fal.ai · Hugging Face · Vercel
 
 → [artificialdispatch-overview](https://github.com/dkingfx/artificialdispatch-overview) — architecture + Mermaid diagram
-
----
-
-## 🏠 Fusembly &nbsp;·&nbsp; [app.fusembly.com](https://app.fusembly.com)
-
-Report builder for home inspection companies. Inspectors bring the completed 4-Point or Wind Mitigation form and their field photos, and Fusembly assembles one finished, branded PDF report with photo sections, appendices and an optional cover page.
-
-In active use by a home inspection company, which worked with me to shape the app around how their inspectors actually work.
-
-Owners get a console with team invites, report statuses, review requests and activity. Reports are merged and rendered server-side with pdf-lib and headless Chromium.
-
-**Stack:** Next.js · TypeScript · Clerk · Vercel Blob · Cloudflare R2 · pdf-lib · PDF.js · Chromium · Vercel
 
 ---
 
