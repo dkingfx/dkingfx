@@ -146,6 +146,21 @@ A Pine Script strategy and chart indicator for the Opening Range Breakout setup.
 
 ---
 
+## 🧪 Home lab
+
+Outside of work I run a home lab, because I like finding out how things work by running them myself. It's where I try open-source tools, rebuild production-style workflows and demos, and check whether something could save money or fit into a company before anyone has to pay for it.
+
+- **Virtualization & containers:** Proxmox for test environments and demos, plus about 50 Docker containers on a UGREEN NAS
+- **Self-hosted alternatives to paid services:** Nextcloud, Immich, Gitea, n8n, MinIO, Jellyfin
+- **Monitoring:** Grafana, Prometheus, Loki, InfluxDB, Vector, NetAlertX
+- **Identity & access:** Authentik single sign-on (OIDC), Nginx Proxy Manager, Cloudflare Tunnel
+- **Networking:** UniFi and Meraki with segmented VLANs, clustered Technitium DNS, documented in NetBox
+- **Automation:** Ansible, Home Assistant, Watchtower
+
+**Stack:** Proxmox · Docker · Linux · PostgreSQL · Redis · Grafana · Prometheus · Authentik · UniFi · Meraki · Ansible
+
+---
+
 ## 🔨 Client Work
 
 - **[Louis V Handyman](https://www.louisvhandyman.com)** — business site for a local handyman service
