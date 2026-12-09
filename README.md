@@ -25,6 +25,7 @@
 | **Apple platforms** | Swift · SwiftUI · SwiftData · watchOS · WidgetKit · Live Activities · App Intents · Speech · Core Location · EventKit · StoreKit · Vision |
 | **AI models & APIs** | Claude (Anthropic API) · OpenAI · [OpenRouter](https://openrouter.ai) · [fal.ai](https://fal.ai) · [Hugging Face](https://huggingface.co) (Hub, Diffusers) · FLUX.1 run locally on Apple Silicon |
 | **Agents** | Claude Code · multi-model agent pipelines with human review · OpenClaw · Hermes Agent (in development) |
+| **Apple platforms** | Swift · SwiftUI · SwiftData · Core Location · EventKit · WidgetKit · ActivityKit · App Intents · watchOS |
 | **Web & backend** | TypeScript · Next.js · React · tRPC · Prisma · PostgreSQL · Convex · Temporal.io · Go · Python |
 | **Auth & payments** | Clerk · Auth0 · Stripe · StoreKit |
 | **Cloud & infra** | Vercel · Cloudflare R2 · AWS · Docker · Vercel Blob · Proxmox · Terraform · Ansible · Packer |
@@ -53,6 +54,16 @@ In active use by a home inspection company, which worked with me to shape the ap
 Owners get a console with team invites, report statuses, review requests and activity. Reports are merged and rendered server-side with pdf-lib and headless Chromium.
 
 **Stack:** Next.js · TypeScript · Clerk · Vercel Blob · Cloudflare R2 · pdf-lib · PDF.js · Chromium · Vercel
+
+---
+
+## 🍎 Pombry &nbsp;·&nbsp; [pombry.app](https://www.pombry.app) &nbsp;·&nbsp; [App Store](https://apps.apple.com/us/app/pombry-to-do-list-reminders/id6799365266)
+
+To-do list, reminders and voice notes for iPhone and Apple Watch, built for brains that capture everything and organize nothing. Capture takes two taps, by voice or text, and things come back at the right time or when you arrive at the right place. Live on the App Store since September 2026 and my most active project, with a version for iPhone Duo in progress.
+
+Fully native: SwiftUI and SwiftData, location reminders on Core Location geofences, speech-to-text on the device, Apple Reminders and Calendar through EventKit, widgets, Live Activities, Siri and Shortcuts through App Intents, and a companion Apple Watch app.
+
+**Stack:** Swift · SwiftUI · SwiftData · Core Location · EventKit · WidgetKit · ActivityKit · App Intents · watchOS
 
 ---
 
